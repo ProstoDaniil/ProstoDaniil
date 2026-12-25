@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Daniil 👋
 
-<!--
-**ProstoDaniil/ProstoDaniil** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build practical tools for Windows, automation and PC gaming. Most of these started as small utilities for my own setup. I share the source and ready-to-run releases so others can use them too.
 
-Here are some ideas to get you started:
+**Focus:** Python desktop apps • Windows tooling • hardware integration • game development with Godot.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Open-source projects
+
+| Project | What it does | Download |
+| --- | --- | --- |
+| [Moniknator](https://github.com/ProstoDaniil/moniknator) | Hardware dashboard for 3.5-inch USB serial displays | [Windows](https://github.com/ProstoDaniil/moniknator/releases/latest) |
+| [FDAS](https://github.com/ProstoDaniil/FDAS) | GIF animation editor for the 132-LED Flydigi Dock 2 Pro | [Windows](https://github.com/ProstoDaniil/FDAS/releases/latest) |
+| [Buldinator](https://github.com/ProstoDaniil/Buldinator) | GUI for packaging Python applications into EXEs and installers | [Windows](https://github.com/ProstoDaniil/Buldinator/releases/latest) |
+| [Borderless Open](https://github.com/ProstoDaniil/borderless-open) | Borderless fullscreen, monitor selection and game-launch profiles | [Windows](https://github.com/ProstoDaniil/borderless-open/releases/latest) |
+| [BT Audio-nator](https://github.com/ProstoDaniil/BT_audio-nator) | Bluetooth audio preferences and local spectrum monitoring | [Windows](https://github.com/ProstoDaniil/BT_audio-nator/releases/latest) |
+| [ControlPowerNator](https://github.com/ProstoDaniil/ControlPowerNator) | Windows power management and diagnostics | [Windows](https://github.com/ProstoDaniil/ControlPowerNator/releases/latest) |
+
+### Earlier experiments
+
+- [Vulkanizer Pro](https://github.com/ProstoDaniil/Vulkanizer-Pro) — experimental DXVK game-profile manager and optional system maintenance. Read the alpha limitations first.
+- [Telegram Form Generator](https://github.com/ProstoDaniil/telegram-form-generator) — historical prototype for HTML forms and messaging integrations, intended for isolated experiments, not production.
+
+The repositories include English/Russian documentation, license information and release checksums. Read each project's instructions and limitations before changing system settings.
+
+---
+
+## Привет, я Даниил
+
+Делаю практичные программы для Windows, автоматизирую повседневные задачи, экспериментирую с железом и разрабатываю игры на Godot. Большинство утилит сначала создавал для себя — теперь делюсь исходниками и готовыми сборками, чтобы они могли пригодиться другим.
+
+Спасибо, что заглянули! Если нашли ошибку или есть идея для улучшения, открывайте issue в соответствующем проекте.

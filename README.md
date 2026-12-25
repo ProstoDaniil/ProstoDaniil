@@ -2,12 +2,13 @@
 
 I build practical tools for Windows, automation and PC gaming. Most of these started as small utilities for my own setup. I share the source and ready-to-run releases so others can use them too.
 
-**Focus:** Python desktop apps • Windows tooling • hardware integration • game development with Godot.
+**Focus:** Rust and Python desktop apps • Windows tooling • hardware integration • game development with Godot.
 
 ## Open-source projects
 
 | Project | What it does | Download |
 | --- | --- | --- |
+| [Hope Image](https://github.com/ProstoDaniil/hope-image) | Fast offline Rust image converter, resize and strict size limit | [Windows](https://github.com/ProstoDaniil/hope-image/releases/latest) |
 | [Moniknator](https://github.com/ProstoDaniil/moniknator) | Hardware dashboard for 3.5-inch USB serial displays | [Windows](https://github.com/ProstoDaniil/moniknator/releases/latest) |
 | [FDAS](https://github.com/ProstoDaniil/FDAS) | GIF animation editor for the 132-LED Flydigi Dock 2 Pro | [Windows](https://github.com/ProstoDaniil/FDAS/releases/latest) |
 | [Buldinator](https://github.com/ProstoDaniil/Buldinator) | GUI for packaging Python applications into EXEs and installers | [Windows](https://github.com/ProstoDaniil/Buldinator/releases/latest) |

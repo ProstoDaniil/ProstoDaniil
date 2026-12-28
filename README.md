@@ -18,6 +18,12 @@ I build practical tools for Windows, automation and PC gaming. Most of these sta
 | [BT Audio-nator](https://github.com/ProstoDaniil/BT_audio-nator) | Bluetooth audio preferences and local spectrum monitoring | [Windows](https://github.com/ProstoDaniil/BT_audio-nator/releases/latest) |
 | [ControlPowerNator](https://github.com/ProstoDaniil/ControlPowerNator) | Windows power management and diagnostics | [Windows](https://github.com/ProstoDaniil/ControlPowerNator/releases/latest) |
 
+### Moniknator Rust 2.0 showcase
+
+[![Physical LCD hardware](https://raw.githubusercontent.com/ProstoDaniil/moniknator-rust/main/docs/hardware-photo.jpg)](https://github.com/ProstoDaniil/moniknator-rust)
+
+[Real hardware photo and GUI screenshot gallery →](https://github.com/ProstoDaniil/moniknator-rust#visual-editor-and-themes)
+
 ### Earlier experiments
 
 - [Vulkanizer Pro](https://github.com/ProstoDaniil/Vulkanizer-Pro) — experimental DXVK game-profile manager and optional system maintenance. Read the alpha limitations first.

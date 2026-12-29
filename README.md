@@ -65,4 +65,4 @@ The repositories include English/Russian documentation, license information and 
 
 Спасибо, что заглянули! Если нашли ошибку или есть идея для улучшения, открывайте issue в соответствующем проекте.
 
-**Contact / Связь:** [Telegram @EvilCat_97](https://t.me/EvilCat_97)
+**Contact / Связь:** [Telegram @EvilCat_97](https://t.me/EvilCat_97) · [Email / Почта](mailto:uksuperdiablodaniil@gmail.com)

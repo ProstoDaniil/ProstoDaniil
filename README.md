@@ -4,6 +4,8 @@ I build practical tools for Windows, automation and PC gaming. Most of these sta
 
 **Focus:** Rust and Python desktop apps • Windows tooling • hardware integration • game development with Godot.
 
+**Open to work & commercial collaborations | IT Automation · Technical Support · Windows/Rust Utilities**
+
 ## Open-source projects
 
 | Project | What it does | Download |
@@ -50,6 +52,8 @@ The repositories include English/Russian documentation, license information and 
 ## Привет, я Даниил
 
 Делаю практичные программы для Windows, автоматизирую повседневные задачи, экспериментирую с железом и разрабатываю игры на Godot. Большинство утилит сначала создавал для себя — теперь делюсь исходниками и готовыми сборками, чтобы они могли пригодиться другим.
+
+**Открыт к предложениям работы и коммерческому сотрудничеству | IT-автоматизация · Техническая поддержка · Windows/Rust-утилиты.**
 
 Новинка: [Hope Windows Toolkit](https://github.com/ProstoDaniil/Hope-Windows-Toolkit) — портативная утилита на Rust для диагностики и настройки Windows 11 с планом изменений и журналом отката. Доступна [первая тестовая версия для Windows x64](https://github.com/ProstoDaniil/Hope-Windows-Toolkit/releases/tag/v0.1.0).
 

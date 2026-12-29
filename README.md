@@ -13,6 +13,7 @@ I build practical tools for Windows, automation and PC gaming. Most of these sta
 | [Moniknator](https://github.com/ProstoDaniil/moniknator) | Hardware dashboard for 3.5-inch USB serial displays | [Windows](https://github.com/ProstoDaniil/moniknator/releases/latest) |
 | [Moniknator Rust](https://github.com/ProstoDaniil/moniknator-rust) | Native Rust USB LCD dashboard, visual widget editor, custom themes, weather and hardware monitoring | [Windows x64 v2.0.3](https://github.com/ProstoDaniil/moniknator-rust/releases/tag/v2.0.3) |
 | [Virtual Moniknator Rust](https://github.com/ProstoDaniil/virtual-moniknator-rust) | Native desktop monitoring widget, animated scenes, configurable window/card shapes and media controls | [Windows x64 v1.3.6](https://github.com/ProstoDaniil/virtual-moniknator-rust/releases/tag/v1.3.6) |
+| [DeskNator](https://github.com/ProstoDaniil/desknator-rust) | Native Rust desktop organizer: hover cards, read-only folder portals, themes and linked blocks | [Windows x64 v0.6.0](https://github.com/ProstoDaniil/desknator-rust/releases/tag/v0.6.0) |
 | [FDAS](https://github.com/ProstoDaniil/FDAS) | GIF animation editor for the 132-LED Flydigi Dock 2 Pro | [Windows](https://github.com/ProstoDaniil/FDAS/releases/latest) |
 | [Buldinator](https://github.com/ProstoDaniil/Buldinator) | GUI for packaging Python applications into EXEs and installers | [Windows](https://github.com/ProstoDaniil/Buldinator/releases/latest) |
 | [Borderless Open](https://github.com/ProstoDaniil/borderless-open) | Borderless fullscreen, monitor selection and game-launch profiles | [Windows](https://github.com/ProstoDaniil/borderless-open/releases/latest) |
@@ -30,6 +31,12 @@ I build practical tools for Windows, automation and PC gaming. Most of these sta
 [![Virtual desktop dashboard (simulated metrics)](https://raw.githubusercontent.com/ProstoDaniil/virtual-moniknator-rust/main/docs/oval-lake.png)](https://github.com/ProstoDaniil/virtual-moniknator-rust)
 
 [Original scenes and visual editor screenshot gallery →](https://github.com/ProstoDaniil/virtual-moniknator-rust#screenshots-and-original-artwork)
+
+### DeskNator 0.6.0 showcase
+
+[![DeskNator synthetic workspace demo](https://raw.githubusercontent.com/ProstoDaniil/desknator-rust/main/docs/DeskNator-demo.png)](https://github.com/ProstoDaniil/desknator-rust)
+
+[Features, native GUI screenshots and release](https://github.com/ProstoDaniil/desknator-rust)
 
 ### Earlier experiments
 
@@ -49,6 +56,8 @@ The repositories include English/Russian documentation, license information and 
 [Moniknator Rust 2.0.3](https://github.com/ProstoDaniil/moniknator-rust) — отдельная нативная программа на Rust для USB LCD: визуальный редактор карточек, оформление, часы, погода и мониторинг железа. [Релиз Windows x64](https://github.com/ProstoDaniil/moniknator-rust/releases/tag/v2.0.3); прежний [Moniknator Python](https://github.com/ProstoDaniil/moniknator) сохранён как отдельный проект.
 
 [Virtual Moniknator 1.3.6](https://github.com/ProstoDaniil/virtual-moniknator-rust) — независимый виджет рабочего стола Windows с живыми сценами, формами окна и карточек, визуальным редактором, мониторингом и управлением медиа. [Релиз Windows x64](https://github.com/ProstoDaniil/virtual-moniknator-rust/releases/tag/v1.3.6).
+
+[DeskNator 0.6.0](https://github.com/ProstoDaniil/desknator-rust) — нативный органайзер Windows на Rust: раскрывающиеся карточки, живые папки, темы, рамки и связанные блоки. [Скачать Windows x64](https://github.com/ProstoDaniil/desknator-rust/releases/tag/v0.6.0).
 
 Спасибо, что заглянули! Если нашли ошибку или есть идея для улучшения, открывайте issue в соответствующем проекте.
 

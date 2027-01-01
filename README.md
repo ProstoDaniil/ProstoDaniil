@@ -8,6 +8,12 @@ I build practical tools for Windows, automation and PC gaming. Most of these sta
 
 **Открыт к предложениям работы и коммерческому сотрудничеству | IT-автоматизация · Техническая поддержка · Windows/Rust-утилиты.**
 
+## Support / Поддержать
+
+If my free tools are useful to you, you can optionally support their development on [Boosty](https://boosty.to/hopeforgestudio). Any contribution is appreciated; the existing free downloads remain available.
+
+Если мои бесплатные программы вам пригодились, вы можете по желанию поддержать их развитие на [Boosty](https://boosty.to/hopeforgestudio). Буду благодарен за любую помощь; бесплатные загрузки остаются доступными.
+
 ## Open-source projects
 
 | Project | What it does | Download |
